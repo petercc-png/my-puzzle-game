@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>拼图（左控右玩）</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="layout">
+    <!-- Left panel -->
+    <aside class="panel" id="left">
+      <div class="timerWrap">
+        <div class="timerLabel">计时</div>
+        <div class="timer" id="timer">00:00:00.00</div>
+        <div class="status" id="info"></div>
+      </div>
+
+      <div class="controls">
+        <label class="btn">
+          导入图片
+          <input id="file" type="file" accept="image/*" hidden />
+        </label>
+
+        <div class="row">
+          <label class="lab">难度</label>
+          <select id="size" class="sel">
+            <option value="3">3×3</option>
+            <option value="4">4×4</option>
+            <option value="5">5×5</option>
+            <option value="6" selected>6×6</option>
+            <option value="9">9×9</option>
+            <option value="12">12×12</option>
+          </select>
+        </div>
+
+        <label class="chk">
+          <input id="chain" type="checkbox" />
+          连锁移动（篮框整体）
+        </label>
+
+        <div class="row">
+          <label class="lab">缝隙</label>
+          <input id="gap" class="rng" type="range" min="0" max="24" step="0.5" value="8" />
+          <span class="val" id="gapv">8</span><span class="unit">px</span>
+        </div>
+
+        <div class="row">
+          <label class="lab">框粗</label>
+          <input id="stroke" class="rng" type="range" min="1" max="12" step="1" value="3" />
+          <span class="val" id="strokev">3</span>
+        </div>
+
+        <div class="row">
+          <label class="lab">圆角</label>
+          <input id="radius" class="rng" type="range" min="0" max="22" step="1" value="6" />
+          <span class="val" id="radiusv">6</span><span class="unit">px</span>
+        </div>
+
+        <div class="btnRow">
+          <button id="shuffle" class="btn2">打乱并开始</button>
+          <button id="reset" class="btn2">复原并暂停</button>
+        </div>
+
+        <div class="hint">
+          <div><b>操作</b></div>
+          <div>• 拖动任意块到另一格松手即可交换。</div>
+          <div>• 勾选“连锁移动”后：拖动蓝框组整体移动，松手会发生排挤交换。</div>
+          <div>• 勾选连锁时按住 <b>Shift</b> 可强制只拖单块。</div>
+          <div class="sub">计时：点击“打乱并开始”才启动；完成自动暂停；再次打乱会重置并重新计时。</div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Right game area -->
+    <main class="game" id="right">
+      <canvas id="cv"></canvas>
+    </main>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

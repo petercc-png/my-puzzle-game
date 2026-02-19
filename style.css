@@ -1,0 +1,175 @@
+:root{
+  --panel-w: 360px;
+  --gap: 16px;
+}
+
+body{
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #111;
+  background: #fafafa;
+}
+
+.layout{
+  display: flex;
+  height: 100vh;
+  gap: var(--gap);
+  padding: var(--gap);
+  box-sizing: border-box;
+}
+
+/* Left */
+.panel{
+  width: var(--panel-w);
+  min-width: 320px;
+  max-width: 420px;
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  border-radius: 16px;
+  padding: 16px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.timerWrap{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.timerLabel{
+  font-size: 14px;
+  color: #555;
+}
+
+.timer{
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.status{
+  font-size: 16px;
+  color: #1a1a1a;
+  min-height: 20px;
+}
+
+.controls{
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 16px;
+}
+
+.btn{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #d7d7d7;
+  background: #fff;
+  border-radius: 12px;
+  padding: 10px 12px;
+  cursor: pointer;
+  user-select: none;
+  font-size: 16px;
+}
+
+.btn2{
+  border: 1px solid #d7d7d7;
+  background: #fff;
+  border-radius: 12px;
+  padding: 10px 12px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.row{
+  display: grid;
+  grid-template-columns: 64px 1fr auto auto;
+  align-items: center;
+  gap: 10px;
+}
+
+.lab{
+  color: #222;
+  font-weight: 600;
+}
+
+.sel{
+  width: 100%;
+  border: 1px solid #d7d7d7;
+  border-radius: 12px;
+  padding: 10px 10px;
+  font-size: 16px;
+  background: #fff;
+}
+
+.rng{
+  width: 100%;
+}
+
+.val{
+  min-width: 28px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+
+.unit{
+  color: #666;
+  font-size: 14px;
+}
+
+.chk{
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  user-select: none;
+  font-size: 16px;
+}
+
+.btnRow{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.hint{
+  margin-top: 6px;
+  padding: 12px;
+  border-radius: 14px;
+  background: #f6f7f9;
+  border: 1px solid #eceef2;
+  color: #333;
+  line-height: 1.5;
+}
+
+.hint .sub{
+  margin-top: 8px;
+  color: #555;
+  font-size: 14px;
+}
+
+/* Right */
+.game{
+  flex: 1;
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  border-radius: 16px;
+  padding: 12px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+#cv{
+  display: block;
+  touch-action: none;
+  background: #f7f7f7;
+  border-radius: 14px;
+}
